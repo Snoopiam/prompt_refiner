@@ -1,0 +1,5 @@
+{
+  "name": "Prompt Refiner",
+  "description": "A professional tool to refine and optimize LLM prompts using Gemini 3 Pro with deep reasoning capabilities.",
+  "requestFramePermissions": []
+}
